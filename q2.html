@@ -2,13 +2,48 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic 8 Ball</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
     <style>
+        h1 {
+            margin: 18px 0 22px;
+            font-size: 48px;
+        }
+
+        input {
+            width: 220px;
+            height: 28px;
+            font-size: 20px;
+        }
+
+        input::placeholder {
+            color: #878787;
+        }
+
+        button {
+            margin-top: 2px;
+            height: 30px;
+            min-width: 48px;
+            font-size: 18px;
+        }
+
+        #answer {
+            margin: 54px 0 0;
+            color: rgb(119, 0, 0);
+            font-family: "Pacifico", cursive;
+            font-size: 48px;
+            line-height: 2;
+        }
     </style>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
+    <input placeholder="ask me anything" /><br />
     <x-magic />
     <script>
         class Magic8Ball extends HTMLElement{
